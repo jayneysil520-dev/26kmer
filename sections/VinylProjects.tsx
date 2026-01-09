@@ -13,7 +13,8 @@ const TOOL_ICONS: Record<string, string> = {
     'C4D': 'https://upload.wikimedia.org/wikipedia/commons/2/23/Cinema_4D_Logo.jpg',
     'React': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
     'ThreeJS': 'https://global.discourse-cdn.com/standard17/uploads/threejs/original/2X/e/e4f86d2200d2d35c30f7b1494e96b9595ebc2751.png',
-    'Jimeng': 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/%E5%8D%B3%E6%A2%A6icon.png',
+    // FIX: Updated to jsDelivr
+    'Jimeng': 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/%E5%8D%B3%E6%A2%A6icon.png',
     'Pinterest': 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pinterest/pinterest-original.svg'
 };
 
@@ -26,17 +27,19 @@ const projects = [
       year: '2025', 
       client: 'DELI', 
       color: '#FF7F27', 
-      img: 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/1-1.png', 
+      // FIX: Updated to jsDelivr
+      img: 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/1-1.png', 
       desc: 'Creating a magical land named "Heart Language Forest" for Deli\'s European and American markets.',
       tools: ['Jimeng', 'PS', 'Figma'],
       layout: 'gallery', 
       detailImages: [
-          'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/Mask%20group-1.png',
+          'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/Mask%20group-1.png',
       ]
   },
   { 
       id: 2, title: '蛋仔派对·得力创作大赛视觉设计', label: 'WEBGL GAME', year: '2025', color: '#FFA500', 
-      img: 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/2-1.png', 
+      // FIX: Updated to jsDelivr
+      img: 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/2-1.png', 
       desc: 'An immersive digital coastline experience bringing the ocean breeze.',
       tools: ['Figma', 'Jimeng', 'AI']
   },
@@ -386,7 +389,7 @@ const VinylProjects: React.FC = () => {
 
     const cardPositions = useMemo(() => [
         { top: '-2%',  left: '5%',  rotate: -15, zIndex: 1 },
-        { top: '25%',  left: '30%', rotate: 12,  zIndex: 2 },
+        { top: '28%',  left: '30%', rotate: 12,  zIndex: 2 },
         { top: '45%',  left: '8%',  rotate: 5,   zIndex: 3 },
         { top: '70%',  left: '25%', rotate: -8,  zIndex: 4 },
         { top: '100%', left: '2%',  rotate: 20,  zIndex: 5 },

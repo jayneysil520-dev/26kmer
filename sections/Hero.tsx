@@ -5,19 +5,20 @@ import PatternPlaceholder from '../components/PatternPlaceholder';
 import Magnetic from '../components/Magnetic';
 
 // --- DATA ---
+// FIX: Using jsDelivr CDN for China accessibility
 const heroCards = [
   { 
       id: 1, 
       color: '#FF7F27', 
       rotate: -12, 
-      img: 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/1.png',
+      img: 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/1.png',
       scale: 1.15
   }, 
   { 
       id: 2, 
       color: '#00A2E8', 
       rotate: 8, 
-      img: 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/2.png',
+      img: 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/2.png',
       scale: 1.05
   }, 
   { id: 3, color: '#55FFFF', rotate: -15, scale: 0.95 }, 

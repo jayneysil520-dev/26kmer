@@ -1,7 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useMotionValueEvent, useMotionValue, useMotionTemplate } from 'framer-motion';
 import Magnetic from './Magnetic';
-import HyperText from './HyperText';
 import VinylLogo from './VinylLogo';
 
 // Optimized Spotlight Link
@@ -35,7 +34,12 @@ const SpotlightLink: React.FC<{ text: string; href: string; onClick?: (e: React.
                     className="pointer-events-none absolute -inset-px transition duration-300 opacity-0 group-hover:opacity-100"
                     style={{ background: gradientBg }}
                 />
-                <span className="relative z-10"><HyperText text={text} /></span>
+                {/* 
+                   FIX: Removed HyperText component here.
+                   HyperText relies on viewport detection which can fail for fixed elements, causing text to stay invisible (opacity: 0).
+                   Using standard span ensures text is always visible.
+                */}
+                <span className="relative z-10 block">{text}</span>
             </motion.a>
         </Magnetic>
     );
@@ -122,7 +126,7 @@ const Navbar: React.FC = () => {
                     whileTap={{ scale: 0.95 }}
                     className="ml-4 px-6 py-2 text-xs font-bold tracking-widest text-black border border-black/10 rounded-full backdrop-blur-md bg-white/30 shadow-sm hover:bg-white/50 transition-all block"
                 >
-                    <HyperText text="CONTACT" />
+                    <span>CONTACT</span>
                 </motion.a>
             </Magnetic>
           </div>

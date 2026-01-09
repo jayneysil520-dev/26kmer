@@ -13,12 +13,8 @@ const skills = [
         percentText: "92%", 
         color: "#F59E0B", 
         tags: "运营设计, 平面设计, 品牌设计",
-        // --- 在这里替换您的内容 ---
-        // 1. 如果您想展示视频：
-        // videoUrl: "https://your-server.com/path/to/video.mp4", 
-        
-        // 2. 如果您想展示图片：
-        previewImg: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260108181225_278_2.jpg",
+        // FIX: Using jsDelivr
+        previewImg: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260108181225_278_2.jpg",
         
         previewRotate: -6 
     },
@@ -29,8 +25,8 @@ const skills = [
         percentText: "87%", 
         color: "#3B82F6", 
         tags: "LIBLIB, Comfy UI, Web UI",
-        // --- 在这里替换您的内容 ---
-        previewImg: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/capa-2-1.png",
+        // FIX: Using jsDelivr
+        previewImg: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/capa-2-1.png",
         previewRotate: 8 
     },
     { 
@@ -40,8 +36,8 @@ const skills = [
         percentText: "82%", 
         color: "#EA580C", 
         tags: "C4D, Blender, Rendering",
-        // --- 在这里替换您的内容 ---
-        previewImg: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/%E7%99%BD%E7%BE%8A.png",
+        // FIX: Using jsDelivr
+        previewImg: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/%E7%99%BD%E7%BE%8A.png",
         previewRotate: -12 
     },
     { 
@@ -51,12 +47,10 @@ const skills = [
         percentText: "80%", 
         color: "#8B5CF6", 
         tags: "After Effects, Premiere Pro",
-        // --- 在这里替换您的内容 ---
-        
-        // 【重要修复】：
-        // 1. 已将 URL 中的空格 " " 替换为 "%20"，这是网络链接的标准格式。
-        // 2. 代码中增加了 key 属性，确保切换到此卡片时视频会强制重新加载并播放。
-        videoUrl: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/1%E6%9C%889%E6%97%A5.mp4",
+        // FIX: Using jsDelivr
+        // 1. Switched to CDN
+        // 2. Encoded filename spaces
+        videoUrl: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/1%E6%9C%889%E6%97%A5.mp4",
         
         previewRotate: 5 
     },
@@ -68,7 +62,7 @@ const softwares = [
     { name: 'Ai', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg', color: '#FF9A00', previewRotate: 8 }, 
     { name: 'Ae', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg', color: '#9999FF', previewRotate: -15 }, 
     { name: 'Bl', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg', color: '#F5792A', previewRotate: 12 }, 
-    { name: 'C4D', iconUrl: 'https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/1197px-C4D_Logo.png', color: '#2A55F5', previewRotate: -8 }, 
+    { name: 'C4D', iconUrl: 'https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/1197px-C4D_Logo.png', color: '#2A55F5', previewRotate: -8 }, 
 ];
 
 // --- DEPTH CONFIG ---
@@ -379,7 +373,8 @@ const Skills: React.FC = () => {
                     transition={{ delay: 1, type: "spring" }}
                 >
                      <img 
-                        src="https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/mouse-render.png" 
+                        // FIX: Updated to jsDelivr
+                        src="https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/mouse-render.png" 
                         onError={(e) => { e.currentTarget.src = "https://cdn-icons-png.flaticon.com/512/9684/9684876.png" }}
                         alt="Mouse" 
                         className="w-full drop-shadow-xl"

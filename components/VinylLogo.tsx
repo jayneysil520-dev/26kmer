@@ -2,29 +2,27 @@ import React, { useRef, useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // --- 音乐播放列表配置 ---
-// 1. 请将您的 mp3 上传到 GitHub
-// 2. 点击 Raw 获取链接
-// 3. 将链接和歌名填入下方数组
+// FIX: Using jsDelivr for China accessibility
 const PLAYLIST = [
     {
         title: "Head in the clouds",
-        url: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/1.mp3" 
+        url: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/1.mp3" 
     },
     {
         title: "Un Amico", 
-        url: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/2.mp3" 
+        url: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/2.mp3" 
     },
     {
         title: "Death bed",
-        url: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/3.mp3"
+        url: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/3.mp3"
     },
     {
         title: "Luv(sic.)pt3", 
-        url: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/4.mp3" 
+        url: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/4.mp3" 
     },
     {
         title: "Repeat until death", 
-        url: "https://raw.githubusercontent.com/jayneysil520-dev/jayneysil/refs/heads/main/5.mp3" 
+        url: "https://cdn.jsdelivr.net/gh/jayneysil520-dev/jayneysil@main/5.mp3" 
     },
 ];
 
